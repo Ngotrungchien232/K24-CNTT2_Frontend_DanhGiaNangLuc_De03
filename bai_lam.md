@@ -1,9 +1,9 @@
 # BÀI LÀM – ĐÁNH GIÁ NĂNG LỰC FRONTEND (K24)
 
 - **Mã đề:** 03
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
+- **Họ tên:** Ngô Trung Chiến
+- **Lớp:** CNTT1
+- **Link repository:** https://github.com/Ngotrungchien232/K24-CNTT2_Frontend_DanhGiaNangLuc_De03
 - **Hệ điều hành (Windows/macOS):**
 - **Mã commit P2 đã nộp trước phút 90 (gõ `git log --oneline -1`):**
 - **Phiên bản Node.js (gõ `node -v`):**
@@ -14,10 +14,10 @@
 
 > Chấm trực tiếp trên mã nguồn thư mục techzone_admin. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 
-- [ ] 4.1.1. Bố cục trang
-- [ ] 4.1.2. Bảng sản phẩm
-- [ ] 4.1.3. Định dạng dữ liệu
-- [ ] 4.1.4. Hiển thị trên điện thoại
+- [x] 4.1.1. Bố cục trang
+- [x] 4.1.2. Bảng sản phẩm
+- [x] 4.1.3. Định dạng dữ liệu
+- [x] 4.1.4. Hiển thị trên điện thoại
 
 ## 4.2. Thêm, sửa, xoá sản phẩm qua API
 
@@ -25,8 +25,8 @@
 
 > Chấm trực tiếp trên mã nguồn thư mục techzone_admin.
 
-- [ ] 4.2.1. Tải danh sách
-- [ ] 4.2.2. Form thêm sản phẩm
+- [x] 4.2.1. Tải danh sách
+- [x] 4.2.2. Form thêm sản phẩm
 - [ ] 4.2.3. Gửi form
 - [ ] 4.2.4. Sửa sản phẩm
 - [ ] 4.2.5. Xoá sản phẩm
@@ -72,16 +72,16 @@ Kết quả đúng:
 
 #### c) Hook đã sửa
 
-> Chấm trực tiếp trên file src/hooks/useProductSearch.js và trang danh sách.
+> Chấm trực tiếp trên file src/hooks/useproductSearch.js và trang danh sách.
 
 ### 4.3.5. Nhật ký dùng AI (giữ – sửa – loại bỏ)
 
 > Ghi ít nhất 2 lần dùng AI có ảnh hưởng đến mã nộp. Không dùng AI trong Pha 2 thì xoá bảng và ghi "Không sử dụng AI trong Pha 2".
 
 | Lần | Câu lệnh chính gửi cho AI | Đoạn mã hoặc ý AI đưa ra (file) | Quyết định (giữ/sửa/loại bỏ) | Lý do | Bằng chứng kiểm chứng (chạy thử gì, kết quả) |
-|---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| --- | ------------------------- | ------------------------------- | ---------------------------- | ----- | -------------------------------------------- |
+| 1   |                           |                                 |                              |       |                                              |
+| 2   |                           |                                 |                              |       |                                              |
 
 ## Ghi chú (không tính điểm)
 
